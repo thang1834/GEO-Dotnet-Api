@@ -3,7 +3,7 @@
     "Provider": "Jwt",
     "RequireConfirmedAccount":true,
     "JwtSettings": {
-      "key": "LVYj7.o.wrkRUsQ*~#->",
+      "key": "CHANGE_ME_USE_ENVIRONMENT_VARIABLE",
       "tokenExpirationInMinutes": 10080,
       "refreshTokenExpirationInDays": 30
     },
